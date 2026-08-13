@@ -1,0 +1,239 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharath K - Backend Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+            <header id="main-header" class="main-header">
+        <div class="container header-container">
+            <button class="menu-toggle" id="header-menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <a href="#hero" class="logo">Bharath K</a>
+        </div>
+    </header>
+
+    <div class="content-overlay" id="content-overlay"></div>
+
+    <aside id="sidebar" class="sidebar push-drawer">
+        <div class="sidebar-top">
+            <button class="close-btn" id="sidebar-close-btn">&times;</button>
+        </div>
+        
+        <nav class="nav-links" id="nav-links">
+            <a href="#hero" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+                <span class="nav-text">Home</span>
+            </a>
+            <a href="#about" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+                <span class="nav-text">About</span>
+            </a>
+            <a href="#experience" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+                <span class="nav-text">Experience</span>
+            </a>
+            <a href="#skills" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                <span class="nav-text">Skills</span>
+            </a>
+            <a href="projects.html" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
+                <span class="nav-text">Projects</span>
+            </a>
+            <a href="internships.html" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg></span>
+                <span class="nav-text">Internships</span>
+            </a>
+            <a href="hackathons.html" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+                <span class="nav-text">Hackathons</span>
+            </a>
+            <a href="#education" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+                <span class="nav-text">Education</span>
+            </a>
+            <a href="#contact" class="nav-item">
+                <span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+                <span class="nav-text">Contact</span>
+            </a>
+        </nav>
+    </aside>
+
+    <div class="main-content-wrapper">
+
+    <main class="container">
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h3>Hello, I'm</h3>
+                <h1>Bharath K</h1>
+                <h3 class="highlight">Backend Developer @ Luna Digital</h3>
+                <p>B.Tech Artificial Intelligence & Data Science student at SNS College of Technology. Passionate about building robust backend architectures and data-driven solutions.</p>
+                
+                <div class="hero-btns">
+                    <a href="projects.html" class="btn btn-primary">View Projects</a>
+                    <a href="internships.html" class="btn btn-outline">View Internships</a>
+                    <a href="#contact" class="btn btn-primary">Contact Me</a>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn" target="_blank">in</a>
+                    <a href="#" aria-label="GitHub" target="_blank">gh</a>
+                    <a href="#" aria-label="Twitter" target="_blank">tw</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <img src="assets/images/profile.png" alt="Bharath K" class="profile-img" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTIwIDIxdi0yYTRgNCAwIDAtNC00SDhhNCA0IDAgMC0wLTQgNHYyIj48L3BhdGg+PGNpcmNsZSBjeD0iMTIiIGN5PSI3IiByPSI0Ij48L2NpcmNsZT48L3N2Zz4='">
+                </div>
+            </div>
+        </section>
+
+<section id="about" style="padding: 6rem 0; border-top: 1px solid var(--glass-border);">
+
+        <h2 class="section-title">About Me</h2>
+        <div class="card glass about-content">
+            <div class="about-text">
+                <h3>Backend Developer & AI Enthusiast</h3>
+                <p>Hello! I am Bharath K, a dedicated technology enthusiast currently pursuing my B.Tech in Artificial Intelligence & Data Science at SNS College of Technology. Alongside my studies, I am gaining practical industry experience working as a Backend Developer at Luna Digital.</p>
+                <p>My academic background provides me with a strong foundation in modern data systems and machine learning, while my professional work focuses on building robust and scalable backend architectures. I am deeply passionate about writing clean code, optimizing systems, and creating software that makes a real-world impact.</p>
+                
+                <ul class="about-details">
+                    <li><span>Name:</span> Bharath K</li>
+                    <li><span>Degree:</span> B.Tech Artificial Intelligence & Data Science</li>
+                    <li><span>College:</span> SNS College of Technology</li>
+                    <li><span>Current Role:</span> Backend Developer</li>
+                    <li><span>Company:</span> Luna Digital</li>
+                </ul>
+            </div>
+        </div>
+    
+</section>
+
+<section id="experience" style="padding: 6rem 0; border-top: 1px solid var(--glass-border);">
+
+        <h2 class="section-title">Professional Experience</h2>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="card glass timeline-content">
+                    <div class="timeline-date">Currently Working</div>
+                    <h3>Backend Developer</h3>
+                    <h4>Luna Digital</h4>
+                    <!-- Space for future additions like responsibilities, technologies, joining date -->
+                </div>
+            </div>
+        </div>
+    
+</section>
+
+<section id="education" style="padding: 6rem 0; border-top: 1px solid var(--glass-border);">
+
+        <h2 class="section-title">Education</h2>
+        
+        <div class="card glass" style="margin-bottom: 3rem;">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h3 class="highlight">B.Tech Artificial Intelligence & Data Science</h3>
+                <h4 style="color: var(--text-muted);">SNS College of Technology</h4>
+            </div>
+            
+            <h3 style="text-align: center; margin-bottom: 2rem;">Academic Performance</h3>
+            
+            <div class="stat-grid">
+                <div class="card glass stat-card">
+                    <div class="stat-value" data-value="8.0" data-suffix=" CGPA">0.0 CGPA</div>
+                    <div class="stat-label">Current CGPA</div>
+                </div>
+                
+                <div class="card glass stat-card">
+                    <div class="stat-value" data-value="80" data-suffix="%">0%</div>
+                    <div class="stat-label">10th Grade</div>
+                </div>
+                
+                <div class="card glass stat-card">
+                    <div class="stat-value" data-value="78" data-suffix="%">0%</div>
+                    <div class="stat-label">12th Grade</div>
+                </div>
+            </div>
+        </div>
+    
+</section>
+
+<section id="skills" style="padding: 6rem 0; border-top: 1px solid var(--glass-border);">
+
+        <h2 class="section-title">Technical Skills</h2>
+        
+        <!-- The content will be dynamically injected by script.js -->
+        <div id="skills-container"></div>
+    
+</section>
+
+
+
+
+
+
+
+<section id="contact" style="padding: 6rem 0; border-top: 1px solid var(--glass-border);">
+
+        <h2 class="section-title">Get In Touch</h2>
+        
+        <div class="card glass contact-container">
+            <form onsubmit="event.preventDefault(); alert('Message sent! (Mock form)');">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" class="form-control" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="form-control" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    
+</section>
+
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Bharath K. All rights reserved.</p>
+        </div>
+    </footer>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
